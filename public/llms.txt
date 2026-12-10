@@ -1,0 +1,8 @@
+# Galageaux Arcade
+
+> Galageaux is a neon arcade shooter for mobile, with coordinated enemy attacks, powerups, and multi-phase bosses.
+
+## Public resources
+
+- [Galageaux Arcade](https://galageaux.com/): Game overview and public download information.
+- [Workside Software portfolio case study](https://worksidesoftware.com/work/galageaux-arcade): Project background and development details.
